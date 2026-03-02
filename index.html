@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Actos de Habla</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Actos de Habla</h1>
+      <p>Explora teoría, practica y escenarios de comunicación.</p>
+      <button id="reset-progress" type="button">Reiniciar progreso</button>
+    </header>
+
+    <nav aria-label="Navegación principal" class="site-nav">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#teoria">Teoría</a></li>
+        <li><a href="#practica">Práctica</a></li>
+        <li><a href="#escenarios">Escenarios</a></li>
+        <li><a href="#acerca">Acerca</a></li>
+      </ul>
+    </nav>
+
+    <main id="main-content">
+      <section id="view-home" data-route="inicio" aria-labelledby="title-home">
+        <h2 id="title-home">Inicio</h2>
+        <p>Bienvenido. Usa el menú para navegar por las vistas del proyecto.</p>
+
+        <section aria-labelledby="title-progress" class="progress-panel">
+          <h3 id="title-progress">Tu progreso</h3>
+          <div class="progress-meta">
+            <span id="progress-label">0% completado</span>
+          </div>
+          <progress id="progress-bar" value="0" max="100">0%</progress>
+        </section>
+      </section>
+
+      <section id="view-theory" data-route="teoria" aria-labelledby="title-theory" hidden>
+        <h2 id="title-theory">Teoría</h2>
+        <p id="theory-content"></p>
+      </section>
+
+      <section id="view-practice" data-route="practica" aria-labelledby="title-practice" hidden>
+        <h2 id="title-practice">Práctica</h2>
+        <p id="practice-content"></p>
+      </section>
+
+      <section id="view-scenarios" data-route="escenarios" aria-labelledby="title-scenarios" hidden>
+        <h2 id="title-scenarios">Escenarios</h2>
+        <p id="scenarios-content"></p>
+      </section>
+
+      <section id="view-about" data-route="acerca" aria-labelledby="title-about" hidden>
+        <h2 id="title-about">Acerca</h2>
+        <p id="about-content"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Proyecto base para navegación SPA sin recarga.</p>
+    </footer>
+
+    <script src="content.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
